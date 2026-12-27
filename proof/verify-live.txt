@@ -1,0 +1,22 @@
+PASS  desktop: sample splat loaded  (47082 splats)
+PASS  desktop: renderer.xr.enabled
+PASS  desktop: canvas renders 3D content (not blank)  (570 colors, red frac 0.0406)
+PASS  scale preset 0.1x applies  (scale 0.1)
+PASS  fit to 4.5 m applies  (size 4.50x1.32x1.96)
+PASS  rotate + floor height apply  (rot 45, floor 0.5)
+PASS  flip toggle applies
+PASS  reset placement
+PASS  file picker loads a local .splat  (sample-coupe.splat, 47082 splats)
+PASS  bundle requests immersive-ar
+PASS  bundle requests immersive-vr
+PASS  bundle calls navigator.xr.requestSession
+PASS  bundle calls renderer.xr.setSession
+PASS  MR + VR buttons present  (mixed reality · quest only | vr · quest only)
+PASS  clicking immersive-ar button calls requestSession(immersive-ar)  ([{"mode":"immersive-ar","init":{"optionalFeatures":["local-floor","hand-tracking"]}}])
+PASS  clicking immersive-vr button calls requestSession(immersive-vr)  ([{"mode":"immersive-vr","init":{"optionalFeatures":["local-floor","hand-tracking"]}}])
+PASS  desktop: 0 console errors / page errors / failed requests
+PASS  phone: canvas renders 3D content (not blank)  (836 colors, red frac 0.0464)
+PASS  phone: controls panel opens
+PASS  phone: 0 console errors / page errors / failed requests
+
+20/20 checks passed
