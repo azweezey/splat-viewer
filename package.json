@@ -1,0 +1,25 @@
+{
+  "name": "splat-viewer",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite",
+    "preview": "vite preview",
+    "verify": "node scripts/verify.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "CC0-1.0",
+  "type": "module",
+  "dependencies": {
+    "@sparkjsdev/spark": "^2.5.0",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vite": "^6.4.6"
+  },
+  "private": true
+}
