@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0d0b12" />
+  <title>Quest Lab · Splat Viewer</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><circle cx=%2216%22 cy=%2216%22 r=%2212%22 fill=%22%23ffb15a%22/></svg>" />
+  <script type="module" crossorigin src="./assets/index-li-Vab7D.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D1KBgL1-.css">
+</head>
+<body>
+  <div id="app"></div>
+
+  <header id="topbar">
+    <div class="brand">splat viewer <span>· quest lab</span></div>
+    <div id="status" role="status">loading sample…</div>
+  </header>
+
+  <div id="xr-buttons">
+    <button id="btn-ar" class="xr" disabled>enter mixed reality</button>
+    <button id="btn-vr" class="xr" disabled>enter vr</button>
+  </div>
+
+  <aside id="panel">
+    <button id="panel-toggle" aria-expanded="true">controls ▾</button>
+    <div id="panel-body">
+      <div class="row">
+        <label class="file-btn">load your own scan (.spz / .splat / .ply / .ksplat)
+          <input id="file" type="file" accept=".spz,.splat,.ply,.ksplat,.sog,.zip,application/octet-stream" />
+        </label>
+        <button id="btn-sample">sample coupe</button>
+      </div>
+      <div id="drop-hint">or drag &amp; drop a scan file onto the view</div>
+
+      <label class="slider">scale <output id="out-scale">1.00×</output>
+        <input id="scale" type="range" min="-2" max="2" step="0.01" value="0" />
+      </label>
+      <div class="row small">
+        <button data-scale="0.1">0.1×</button>
+        <button data-scale="1">1×</button>
+        <button data-scale="10">10×</button>
+        <button id="btn-fit">fit to 4.5 m</button>
+      </div>
+
+      <label class="slider">rotate <output id="out-rot">0°</output>
+        <input id="rot" type="range" min="-180" max="180" step="1" value="0" />
+      </label>
+
+      <label class="slider">floor height <output id="out-floor">0.00 m</output>
+        <input id="floor" type="range" min="-2" max="2" step="0.01" value="0" />
+      </label>
+
+      <div class="row small">
+        <button id="btn-flip" aria-pressed="false">flip upside-down fix: off</button>
+        <button id="btn-reset">reset placement</button>
+      </div>
+      <div id="info" class="info"></div>
+    </div>
+  </aside>
+
+  <div id="hint">drag to orbit · scroll / pinch to zoom · right-drag to pan</div>
+</body>
+</html>
